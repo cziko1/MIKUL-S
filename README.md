@@ -1,2 +1,2 @@
-# MIKUL-S
-Nézz az asztalod jobb oldali szekrényének az aljába
+# MIKULAS
+# Nézz az asztalod jobb oldali szekrényének az aljába
