@@ -1,2 +1,2 @@
 # MIKULAS
-# Nézz az asztalod jobb oldali szekrényének az aljába
+# Nézz be az asztalod jobb oldali szekrényének az aljára!
